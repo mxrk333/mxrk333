@@ -21,5 +21,3 @@ Always learning, building, and improving.
 </p>
 
 ---
-
-<sub>A quick note: The jokes are just for fun and aren't meant to reflect my professional approach. I take engineering, accountability, and continuous learning seriously. Wishing everyone clean builds, peaceful deployments, and a little less debugging. ✌️</sub>
